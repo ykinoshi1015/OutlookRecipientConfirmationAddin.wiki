@@ -1,2 +1,2 @@
-* [Home](https://github.com/ykinoshi1015/OutlookRecipientConfirmationAddin)  
+* [リポジトリホーム](https://github.com/ykinoshi1015/OutlookRecipientConfirmationAddin)  
 * [FAQ](https://github.com/ykinoshi1015/OutlookRecipientConfirmationAddin/wiki/FAQ)  
